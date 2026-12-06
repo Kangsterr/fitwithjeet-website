@@ -11,7 +11,7 @@ export const site = {
   // TODO: add Jeet's contact email. While empty, the contact form sends
   // people to the booking page instead of opening an email.
   email: "",
-  // Hero photo (from https://www.instagram.com/p/C9-CLHsIldT/).
+  // Hero photo of Jeet (supplied by Harkirat).
   // Set to null to show the placeholder box instead.
   heroImage: "/images/hero.jpg" as string | null,
 };
