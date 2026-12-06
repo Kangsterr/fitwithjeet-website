@@ -14,6 +14,8 @@ export const site = {
   // Hero photo of Jeet (supplied by Harkirat).
   // Set to null to show the placeholder box instead.
   heroImage: "/images/hero.jpg" as string | null,
+  // Photo for the "Hi, I'm Jeet" section. Set to null to show a placeholder.
+  coachImage: "/images/coach.jpg" as string | null,
 };
 
 export const nav = [
@@ -42,12 +44,12 @@ export const testimonials = [
   { name: "Client name", when: "Month 2026", quote: "Placeholder: paste a real client review here." },
 ];
 
-// PLACEHOLDER: add before/after photos (with client permission) to
-// public/images/results/ and set `images` to their paths.
-export const transformations = [
-  { duration: "3 months", images: [] as string[] },
-  { duration: "6 months", images: [] as string[] },
-  { duration: "12 months", images: [] as string[] },
+// Before/after photos from @fitwithjeet client posts. Add a `caption`
+// (e.g. duration or weight change) where known.
+export const transformations: { image: string; caption?: string }[] = [
+  { image: "/images/results/result-1.jpg" },
+  { image: "/images/results/result-2.jpg" },
+  { image: "/images/results/result-3.jpg", caption: "67.9 kg → 52.7 kg" },
 ];
 
 export const helpPoints = [
