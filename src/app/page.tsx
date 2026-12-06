@@ -125,7 +125,17 @@ export default function Home() {
         {/* About */}
         <section id="about" className="scroll-mt-24 py-12">
           <div className="grid gap-10 md:grid-cols-2">
-            <Placeholder label="Coach photo" className="aspect-[4/5] w-full" />
+            {site.coachImage ? (
+              <Image
+                src={site.coachImage}
+                alt="Simranjeet Singh, nutrition coach"
+                width={950}
+                height={1192}
+                className="aspect-[4/5] w-full rounded-3xl object-cover"
+              />
+            ) : (
+              <Placeholder label="Coach photo" className="aspect-[4/5] w-full" />
+            )}
             <div className="flex flex-col justify-center">
               <p className="text-sm font-semibold text-muted">Meet your coach</p>
               <h2 className="mt-2 text-3xl font-bold tracking-tight md:text-4xl">

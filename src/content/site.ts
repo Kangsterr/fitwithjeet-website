@@ -14,6 +14,8 @@ export const site = {
   // Hero photo of Jeet (supplied by Harkirat).
   // Set to null to show the placeholder box instead.
   heroImage: "/images/hero.jpg" as string | null,
+  // Photo for the "Hi, I'm Jeet" section. Set to null to show a placeholder.
+  coachImage: "/images/coach.jpg" as string | null,
 };
 
 export const nav = [
