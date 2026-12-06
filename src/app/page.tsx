@@ -166,26 +166,19 @@ export default function Home() {
             sub="Clients who trusted the process and built results that last."
           />
           <div className="grid gap-5 md:grid-cols-3">
-            {transformations.map((t) => (
-              <div key={t.duration}>
-                {t.images.length ? (
-                  <div className="grid grid-cols-2 gap-2">
-                    {t.images.map((src) => (
-                      <Image
-                        key={src}
-                        src={src}
-                        alt={`Client transformation after ${t.duration}`}
-                        width={600}
-                        height={800}
-                        className="aspect-[3/4] w-full rounded-2xl object-cover"
-                      />
-                    ))}
-                  </div>
-                ) : (
-                  <Placeholder label="Before / after photo" className="aspect-[3/4] w-full" />
+            {transformations.map((t, i) => (
+              <figure key={t.image}>
+                <Image
+                  src={t.image}
+                  alt={`Client before and after transformation ${i + 1}`}
+                  width={1120}
+                  height={1100}
+                  className="aspect-square w-full rounded-3xl object-cover"
+                />
+                {t.caption && (
+                  <figcaption className="mt-3 text-sm font-semibold">{t.caption}</figcaption>
                 )}
-                <p className="mt-3 text-sm font-semibold">{t.duration}</p>
-              </div>
+              </figure>
             ))}
           </div>
         </section>
