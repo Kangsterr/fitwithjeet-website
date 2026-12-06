@@ -17,7 +17,7 @@ Open http://localhost:3000.
 
 All text, links and image paths live in `src/content/site.ts`.
 
-- **Hero photo:** put the image at `public/images/hero.jpg` and set `heroImage: "/images/hero.jpg"`.
+- **Hero photo:** `public/images/hero.jpg`, set via `heroImage`.
 - **Testimonials, transformations, prices:** marked `PLACEHOLDER` / `TODO` in that file.
 - **Email:** set `email` to turn the contact form into a prefilled email. While it is empty, the form opens the booking page.
 
