@@ -66,8 +66,8 @@ export default function Home() {
               <Image
                 src={site.heroImage}
                 alt="Simranjeet Singh, FitWithJeet coach"
-                width={950}
-                height={1192}
+                width={1256}
+                height={1408}
                 priority
                 className="aspect-[4/5] w-full rounded-3xl object-cover"
               />
